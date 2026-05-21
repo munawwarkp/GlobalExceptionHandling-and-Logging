@@ -45,3 +45,4 @@ D:\Munawwar\TestLogging\TestLogging\bin\Debug\net10.0\Serilog.Sinks.Debug.dll
 D:\Munawwar\TestLogging\TestLogging\bin\Debug\net10.0\Serilog.Sinks.File.dll
 D:\Munawwar\TestLogging\TestLogging\bin\Debug\net10.0\Serilog.Enrichers.Environment.dll
 D:\Munawwar\TestLogging\TestLogging\bin\Debug\net10.0\Serilog.Enrichers.Thread.dll
+D:\Munawwar\TestLogging\TestLogging\obj\Debug\net10.0\TestLogging.sourcelink.json

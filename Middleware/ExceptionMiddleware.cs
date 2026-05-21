@@ -17,9 +17,12 @@ namespace TestLogging.Middleware
             {
                 Status = 500,
                 Title = "Server Error",
-                Detail = exception.Message,
+                Detail = "An unexpected error occured",
             };
-              httpContext.Response.StatusCode = 500;
+
+            problemDetails.Extensions["traceId"] = httpContext.TraceIdentifier;
+
+             httpContext.Response.StatusCode = 500;
 
             await httpContext.Response.WriteAsJsonAsync(
                     problemDetails,
